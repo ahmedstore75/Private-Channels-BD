@@ -3,7 +3,25 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 12:31:11 PM 05-12-2026 (BD Time)
-# All channel : 0
+# Last Updated: 01:31:19 AM 06-12-2026 (BD Time)
+# All channel : 6
 #=================================
+
+#EXTINF:-1 tvg-id="tapmad-20686" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796373588540x302.jpg" group-title="Mma",Adesanya vs Kopylov - Fight Night - UFC 2026
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20725" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796118960540x302.jpg" group-title="Skateboarding",CT Race 1 - Tamanique - El Salvador - Race 1 - World Downhill Skateboarding Championship (WDSC) 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20657" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110795540x302.jpg" group-title="Football",Monaco vs Angers - MATCHDAY 13 - French Ligue 1 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20656" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110665540x302.jpg" group-title="Football",Paris FC vs Le Mans - MATCHDAY 13 - French Ligue 1 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20655" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110520540x302.jpg" group-title="Football",Strasbourg vs Lorient - MATCHDAY 13 - French Ligue 1 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20654" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110209540x302.jpg" group-title="Football",Lens vs Le Havre - MATCHDAY 13 - French Ligue 1 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 
