@@ -3,7 +3,16 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 01:01:10 PM 14-12-2026 (BD Time)
-# All channel : 0
+# Last Updated: 03:31:14 PM 15-12-2026 (BD Time)
+# All channel : 3
 #=================================
+
+#EXTINF:-1 tvg-id="tapmad-20816" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284995540x302.jpg" group-title="Cricket",Brisbane Heat vs Sydney Sixers - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20393" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232193540x302.jpg" group-title="Football",PWD Sports Club vs Arambagh Krira Shangha - MATCHDAY 8 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20391" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797232023540x302.jpg" group-title="Football",Dhaka Wanderers Club vs Bangladesh Police FC - MATCHDAY 8 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 
