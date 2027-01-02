@@ -1,9 +1,12 @@
 #EXTM3U
 #=================================
-# Playlist name : Tapmad Playlist
-# Developed by: Monirul Islam
-# Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 11:01:07 AM 02-01-2027 (BD Time)
-# All channel : 0
+# Playlist name       : Tapmad Auto Update Playlist
+# Developed by        : Monirul Islam {SM}
+# Telegram group      : https://t.me/sm_iptv_bd
+# Last Updated        : 07:01:26 PM 02-01-2027 (BD Time)
+# Account Contributor : Zibo Play BD
 #=================================
+
+#EXTINF:-1 tvg-id="tapmad-21369" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798850317540x302.jpg" group-title="Football",Rayo Vallecano vs Atletico Madrid - MATCHDAY 18 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 
